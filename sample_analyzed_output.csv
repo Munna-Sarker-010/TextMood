@@ -1,0 +1,9 @@
+﻿Review,Rating,Date,TextMood_Verdict,TextMood_Score,Customer_Likes,Customer_Average,Customer_Dislikes,Action_Recommendation
+The battery is good but camera is average and I do not like the speaker at all.,4,2026-10-01,MIXED,-0.18,Battery Life,Camera Quality,Speaker & Audio,Upgrade Speaker & Audio to reduce return rate. | Enhance Camera Quality to convert mediocre ratings to 5 stars. | Highlight Battery Life in ad headlines and product listing.
+Love the battery life and fast charging. Screen is bright and crisp!,5,2026-10-02,POSITIVE,+0.81,"Battery Life, Performance, Battery & Charging, Screen & Display",,,"Highlight Battery Life, Performance in ad headlines and product listing."
+Speaker sounds tinny and distorted. Really disappointed with audio.,2,2026-10-03,NEGATIVE,-0.73,,,"Speaker & Audio, Sound & Audio","Upgrade Speaker & Audio, Sound & Audio to reduce return rate."
+"Camera quality in low light is terrible. However, build quality is solid.",3,2026-10-04,MIXED,-0.56,Build Quality,,Camera Quality,Upgrade Camera Quality to reduce return rate. | Highlight Build Quality in ad headlines and product listing.
+Customer support was very helpful when the charger stopped working.,5,2026-10-05,POSITIVE,+0.60,"Customer Support, Charger",,,"Highlight Customer Support, Charger in ad headlines and product listing."
+App crashes during checkout and speed is sluggish.,1,2026-10-06,NEGATIVE,-0.40,,,"Mobile App, App Stability, Checkout Flow, Speed & Performance","Upgrade Mobile App, App Stability to reduce return rate."
+The design is sleek and lightweight. Fits nicely in hand.,5,2026-10-07,POSITIVE,+0.73,,"Design & Aesthetics, Weight",,"Enhance Design & Aesthetics, Weight to convert mediocre ratings to 5 stars."
+Price is too high for what it offers. Mediocre performance.,2,2026-10-08,NEUTRAL,+0.00,,"Price & Value, Performance",,"Enhance Price & Value, Performance to convert mediocre ratings to 5 stars."

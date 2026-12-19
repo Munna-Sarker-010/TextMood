@@ -1,0 +1,21 @@
+# TextMood - your own words
+# ------------------------------------------------------------------
+# Write one line for each word. Use these three labels only:
+#
+#   GOOD:    a word that means people like it
+#   BAD:     a word that means people do not like it
+#   FEATURE: a thing people talk about, and the name to show
+#
+# Lines that start with # are notes. TextMood ignores them.
+# Save this file, then open the app again.
+#
+# Examples (remove the # to use them):
+#
+# GOOD: snappy
+# GOOD: value for money
+# BAD: overheating
+# BAD: rip off
+# FEATURE: screen protector = Screen Protector
+# FEATURE: air fryer = Air Fryer
+#
+# Add your words under this line:
